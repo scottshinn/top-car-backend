@@ -1,0 +1,32 @@
+{
+  "name": "top-car-backend",
+  "version": "1.0.0",
+  "description": "Syria's top car backend",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scottshinn/top-car-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/scottshinn/top-car-backend/issues"
+  },
+  "homepage": "https://github.com/scottshinn/top-car-backend#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.104.1",
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
